@@ -1,0 +1,9 @@
+The UK government has introduced various pension reforms over the past decade, which have reduced the generosity of the public pension system and encouraged greater private saving. This means that in the future pension incomes will increasingly be driven by individuals’ choices about how much to save and the return that these savings achieve. 
+
+This project will use Understanding Society (USoc), which has rich information on both individual circumstances and pension saving, to measure inequalities in pension saving decisions. This would build on recent work Laurence did with Rowena looking at differences in pension saving rates by gender and age. In addition, there are many other dimensions that could be studied in USoc, including: ethnicity, education, region, and health/disability. We should also check if there are any other variables in USoc that could be interesting. If time allows, we could then look at the effect of automatic enrolment on both pension membership and the distribution of contribution rates, as well as its effect on pension saving inequalities. 
+
+Related readings include: 
+- [Lifecycle patterns in pension saving - IFS report 2021](https://ifs.org.uk/publications/15425)
+- [Saving for retirement in Great Britain: April 2018 to March 2020 - ONS report 2022](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/pensionwealthingreatbritain/april2018tomarch2020#building-pension-wealth-over-a-lifetime)
+- [Understanding the gender pension gap - IFS observation 2021](https://ifs.org.uk/publications/15425)
+- Draft IFS report - when and why do employees change their pension saving? (See project folder)
