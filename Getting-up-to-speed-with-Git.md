@@ -1,0 +1,3 @@
+Git is an open-source version control system and is used in the vast majority of sofware projects out there today. It is also becoming more commonly used in research projects, allowing you to keep a track of the history of your project over time in a clean and organised way, as well as to sort out problems when multiple researchers are working on the same file at once. 
+
+To learn the principles behind git, I would recommend watching an IFS Tech presentation that Max gave a few weeks ago - see the useful_resources subfolder in the project folder on the P: drive for a link. The [Git handbook](https://docs.github.com/en/get-started/using-git/about-git) is another great resource.
