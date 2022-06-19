@@ -14,5 +14,12 @@ If you also love the rush you get from ticking off a to-do list item, feel free 
 - [ ] [Thunderbird](https://www.thunderbird.net/en-GB/) (for email)
 - [ ] Google calendar - join with your IFS email address. See the [intranet](https://intranet.ifs.org.uk/share/page/site/ifs-net/wiki-page?title=Google_Workspace) for info on Google workspace
 - [ ] [Windows terminal](https://apps.microsoft.com/store/detail/windows-terminal/9N0DX20HK701?hl=en-gb&gl=GB) (optional)
-- [ ] Git 
+- [ ] [Git](https://git-scm.com/downloads)
 - [ ] Github
+
+## Reading to do over the first week
+
+- [ ] This wiki
+- [ ] [Saving for retirement in Great Britain: April 2018 to March 2020 - ONS report 2022](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/pensionwealthingreatbritain/april2018tomarch2020#building-pension-wealth-over-a-lifetime)
+- [ ] [Code and data for the social sciences: a practitioner's guide](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf)
+- [ ] Any of the links in [[Getting up to speed with Git]] or [[Getting up to speed with Github and the Github workflow]]
