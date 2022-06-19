@@ -22,4 +22,4 @@ If you also love the rush you get from ticking off a to-do list item, feel free 
 - [ ] This wiki
 - [ ] [Saving for retirement in Great Britain: April 2018 to March 2020 - ONS report 2022](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/pensionwealthingreatbritain/april2018tomarch2020#building-pension-wealth-over-a-lifetime)
 - [ ] [Code and data for the social sciences: a practitioner's guide](https://web.stanford.edu/~gentzkow/research/CodeAndData.pdf)
-- [ ] Any of the links in [[Getting up to speed with Git]] or [[Getting up to speed with Github and the Github workflow]]
+- [ ] As necessary, any of the relevant links in [[Getting up to speed with Git]] or [[Getting up to speed with Github and the Github workflow]]
