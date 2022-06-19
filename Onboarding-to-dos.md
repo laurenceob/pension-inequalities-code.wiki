@@ -1,3 +1,5 @@
+If you also love the rush you get from ticking off a to-do list item, feel free to edit this page as you complete the tasks. To do this, you can replace `[ ]` with `[x]` in the markdown code.  
+
 ## General things
 
 - [ ] Get card
