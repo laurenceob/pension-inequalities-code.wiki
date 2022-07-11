@@ -1,3 +1,4 @@
+- [ ] Send document to Jonathan along with summary of main results for other variables (educ, health, region)
 - [ ] Do regressions pre and post AE (maybe aggregate Bangladeshi and Pakistani if needed?). Maybe just for employees
 - [ ] Split out white British and other whites
 - [ ] Interact age and education
