@@ -1,0 +1,10 @@
+- [ ] Do regressions pre and post AE (maybe aggregate Bangladeshi and Pakistani if needed?). Maybe just for employees
+- [ ] Split out white British and other whites
+- [ ] Interact age and education
+- [ ] Table of pension saving rates among everyone (not just workers) - split by men and women 
+- [ ] Double check sample sizes again (compared to 90k people in the age table) and include missing dummies
+- [ ] Think more about graph of distribution of pension saving by earnings - maybe don't log it and do a box plot in £ per week
+- [ ] Include a dummy for whether annual earnings over 10k (in nominal terms), interacted with sector variable 
+- [ ] Related to this, check that the AE limit was always 10k
+- [ ] Can we use proxy interviews?
+- [ ] Would also be interesting to look at ethnicity gaps by sex
